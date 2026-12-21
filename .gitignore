@@ -1,0 +1,31 @@
+# ==============================================================================
+# Siemens NX Temporary, Lock & Log Files
+# ==============================================================================
+*.bak
+*.log
+*.syslog
+*.lck
+*~
+
+# By default, generated binary NX parts (.prt) are excluded so the repository
+# remains 100% pure, lightweight, version-controlled Python Code-to-CAD source.
+# (Uncomment or move to Git LFS if you wish to publish pre-built .prt binaries.)
+*.prt
+
+# ==============================================================================
+# Python & IDE Artifacts
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.vscode/
+.idea/
+
+# ==============================================================================
+# macOS & Windows OS Metadata
+# ==============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
