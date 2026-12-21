@@ -9,7 +9,15 @@
 > **A complete, engineering-grade Formula 1 2030 2.1-Liter 90° Twin-Turbo Hybrid V8 Power Unit generated 100% programmatically through Python `NXOpen` scripts in Siemens NX 2412 — zero static STEP/IGES imports, 100% native editable Parasolid feature trees, associative NX `Expressions`, and deterministic car-line packaging.**
 
 <p align="center">
-  <img src="./docs/assets/nx_full_pu_hero_rear_lh.jpg" alt="F1 2030 V8 Power Unit — Complete 100% Parametric Assembly in Siemens NX 2412 (Rear-LH View)" width="92%">
+  <img src="./docs/assets/studio_hero_render.jpg" alt="F1 2030 V8 Resurgence — Studio Visualization of the Complete Power Unit" width="100%">
+  <br>
+  <sub><em>Studio visualization (AI-enhanced rendering of the native NX 2412 assembly geometry). Raw, unedited Siemens NX viewport captures are shown in the <a href="#verified-siemens-nx-2412-viewport-gallery">Verified NX 2412 Gallery</a>.</em></sub>
+</p>
+
+<p align="center">
+  <img src="./docs/assets/studio_cutaway_render.jpg" alt="F1 2030 V8 Resurgence — Studio X-Ray Mechanical Cutaway" width="100%">
+  <br>
+  <sub><em>Studio X-Ray cutaway: 180° flat-plane crankshaft, Ti-6Al-4V H-beam rods, slipper pistons, 3-stage MGU-K spur gear cascade & twin Hot-V turbos.</em></sub>
 </p>
 
 ---
